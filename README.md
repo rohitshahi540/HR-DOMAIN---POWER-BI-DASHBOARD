@@ -6,18 +6,30 @@ This Power BI project focuses on analyzing employee data for TechnoEdge, an orga
 
 Dataset Description
 
-HR dataset with 50 records and 35 columns
+* HR dataset with 50 records and 35 columns
 
-Contains employee details such as:
+* Contains employee details such as:
 
-Employee ID & Name
+* Employee ID & Name
 
-Department & Job Role
+* Department & Job Role
 
-Date of Birth & Date of Joining
+* Date of Birth & Date of Joining
 
-Salary & Experience
+* Salary & Experience
 
-Gender, Country, Attendance
+* Gender, Country, Attendance
 
-Education, Skills, and Benefits
+* Education, Skills, and Benefits
+
+Tools & Technologies Used
+
+* Power BI Desktop
+
+* Power Query (ETL & Data Cleaning)
+
+* DAX (Calculated Columns & Measures)
+
+* Data Visualization & Dashboard Design
+
+
